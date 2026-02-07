@@ -28,13 +28,18 @@ The message to be displayed is 'Hello'
 Address Char Code
 
 F000H    H      10
+
 F001H    E      0E
+
 F002H    L      11
+
 F003H    L      11
+
 F004H    O      1C
+
 F005H    blank  15
 
-Steps for execution:-
+STEPS FOR EXECUTION:-
 
 1- Start the program & initialise the stack ptr to FEFFH.
 
