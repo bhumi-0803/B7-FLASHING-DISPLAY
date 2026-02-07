@@ -1,0 +1,28 @@
+
+ Here are the calculations
+ delay loop program      T STATES
+ delay: LXI D,COUNT      7T
+ loop:  DCX D            6T
+        MOV A,E          4T
+        ORA D            4T
+        JNZ loop         10T/7T
+        RET
+
+CLOCK frequency of 8085 microprocessor system is = 3MHz
+clock period(T)=1/f=(1/3)×10⁻⁶=0.33×10⁻⁶ seconds
+
+Total Delay= time to execute instructions outside loop + time to execute instructions
+
+designing delay loop for 0.5 seconds
+Time for one T state=0.33μsec
+
+Total number of T states required for 0.5 sec=0.5sec/0.33μsec=1.5×10⁶
+
+TOTAL NUMBER OF TOTAL STATES USING PROGRAM =17+24×COUNT 
+                                           =1.5×10⁶
+							
+							COUNT          =1.5×10⁶-17/24
+							               =6.25×10⁴
+										   =62500
+							COUNT		   =F424H
+
