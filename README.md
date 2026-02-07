@@ -25,19 +25,19 @@ DELAY Subroutine (user-defined)
 
 The message to be displayed is 'Hello'
 
-Address Char Code
+Address   Char   Code
 
-F000H    H      10
+F000H     H       10
 
-F001H    E      0E
+F001H     E       0E
 
-F002H    L      11
+F002H     L       11
 
-F003H    L      11
+F003H     L       11
 
-F004H    O      1C
+F004H     O       1C
 
-F005H    blank  15
+F005H     blank   15
 
 STEPS FOR EXECUTION:-
 
